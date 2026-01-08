@@ -1,0 +1,42 @@
+# --- Python / Virtual Environment ---
+# Exclude local environment folders to keep the repository clean
+venv/
+env/
+ENV/
+bin/
+lib/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.installed.cfg
+*.egg-info
+*.egg
+
+# --- Security & Environment Variables ---
+# MANDATORY: Exclude the .env file containing SECRET_KEY and DB_PASSWORD
+.env
+
+# --- Django Specifics ---
+# Exclude local media and static files
+backend/media/
+backend/static/
+*.log
+db.sqlite3
+
+# --- AI & Machine Learning ---
+# Exclude large local datasets and heavy model files
+ml_service/datasets/
+ml_service/*.h5
+ml_service/*.tflite
+
+# --- Node.js / Frontend ---
+# Exclude the heavy node_modules folder
+frontend/node_modules/
+frontend/build/
+.eslintcache
+
+# --- System & IDE ---
+.DS_Store
+.vscode/
+.idea/
